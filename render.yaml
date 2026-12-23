@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: rmkbl
+    runtime: docker
+    plan: free              # a paid plan removes the ~1 min cold starts
+    healthCheckPath: /healthz
+    envVars:
+      # Random secrets Render generates for you. Never shared anywhere but
+      # your Render dashboard and Claude's connector settings.
+      - key: OAUTH_CLIENT_ID
+        generateValue: true
+      - key: OAUTH_CLIENT_SECRET
+        generateValue: true
+      - key: OWNER_PASSWORD
+        generateValue: true
+      - key: SIGNING_KEY
+        generateValue: true
+      # Render asks you for these when you create the service.
+      - key: REMARKABLE_TOKEN      # from register.py
+        sync: false
+      - key: REMARKABLE_ROOT_PATH  # the one folder Claude may see, or / for everything
+        sync: false

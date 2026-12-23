@@ -1,0 +1,11 @@
+__pycache__/
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Secrets and tablet content
+.env*
+!.env.example
+.rmapi
+*.rm
+*.rmdoc

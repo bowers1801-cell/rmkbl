@@ -1,0 +1,6 @@
+# Pinned so an upstream change can't silently alter your server.
+remarkable-mcp @ git+https://github.com/SamMorrowDrums/remarkable-mcp.git@f6701ab917c353e19bae72b0266bea7d75433c28
+mcp==2.4.0
+PyJWT==2.15.1
+starlette==1.11.2
+uvicorn==0.58.0
